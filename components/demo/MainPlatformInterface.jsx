@@ -16,8 +16,8 @@ const MainPlatformInterface = ({ crops, nurseries, toxicPlants, onCropSelect }) 
     { id: "search", label: "Crop Search", icon: Search, component: CropSearchTab },
     { id: "guides", label: "Growing Guides", icon: BookOpen, component: GuidesTab },
     { id: "nurseries", label: "Find Nurseries", icon: MapPin, component: NurseriesTab },
-    { id: "safety", label: "Plant Safety", icon: AlertTriangle, component: SafetyTab },
-    { id: "experts", label: "Expert Connect", icon: Users, component: ExpertsTab },
+    // { id: "safety", label: "Plant Safety", icon: AlertTriangle, component: SafetyTab },
+    // { id: "experts", label: "Expert Connect", icon: Users, component: ExpertsTab },
   ];
 
   const ActiveComponent = tabs.find((tab) => tab.id === activeTab)?.component;

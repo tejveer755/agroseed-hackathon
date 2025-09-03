@@ -1,362 +1,602 @@
-export const data = [
+export const data =[
   {
-    "id": 1,
-    "name": { "en": "Wheat", "hi": "गेहूँ" },
-    "image": "/images/wheat.jpg",
-    "soilTypes": [{ "en": "Loamy", "hi": "दोमट मिट्टी" }, { "en": "Clay", "hi": "चिकनी मिट्टी" }],
-    "seasons": [{ "en": "Rabi", "hi": "रबी" }, { "en": "Winter", "hi": "सर्दी" }],
-    "idealTemperature": "15-25°C",
-    "waterRequirement": { "en": "Moderate", "hi": "मध्यम" },
-    "yieldPerAcre": "30-35 quintals",
-    "description": {
-      "en": "Wheat is a staple crop grown in winter. Requires moderate water and loamy or clay soil.",
-      "hi": "गेहूँ सर्दियों में उगाई जाने वाली मुख्य फसल है। इसे मध्यम पानी और दोमट या चिकनी मिट्टी की जरूरत होती है।"
+    id: 1,
+    name: { en: 'Rice', hi: 'चावल' },
+    description: {
+      en: 'Rice is a staple cereal grain that serves as a primary food source for over half of the world population.',
+      hi: 'चावल एक मुख्य अनाज है जो दुनिया की आधी से अधिक आबादी का मुख्य भोजन है।'
     },
-    "seedSources": [
-      { "name": "Local Nursery A", "distanceKm": 5 },
-      { "name": "Local Nursery B", "distanceKm": 8 }
-    ]
+    idealTemperature: '20-35°C',
+    waterRequirement: { en: 'High', hi: 'अधिक' },
+    yieldPerAcre: '40-60 quintals',
+    seasons: [{ en: 'Kharif', hi: 'खरीफ' }],
+    soilTypes: [
+      { en: 'Clay', hi: 'चिकनी मिट्टी' },
+      { en: 'Loamy', hi: 'दोमट मिट्टी' }
+    ],
+    isPopular: true,
+    marketPrice: { current: 2100, trend: 'up', change: 150 },
+    profitability: 85,
+    riskLevel: 'low',
+    growthDuration: '120-150 days',
+    diseases: ['Blast', 'Brown Spot', 'Bacterial Blight'],
+    nutrients: { N: 'High', P: 'Medium', K: 'High' },
+    aiScore: 92,
+    sustainabilityScore: 78
   },
   {
-    "id": 2,
-    "name": { "en": "Rice", "hi": "चावल" },
-    "image": "/images/rice.jpg",
-    "soilTypes": [{ "en": "Clay", "hi": "चिकनी मिट्टी" }, { "en": "Alluvial", "hi": "जलोढ़ मिट्टी" }],
-    "seasons": [{ "en": "Kharif", "hi": "खरीफ" }, { "en": "Monsoon", "hi": "मानसून" }],
-    "idealTemperature": "20-35°C",
-    "waterRequirement": { "en": "High", "hi": "अधिक" },
-    "yieldPerAcre": "25-40 quintals",
-    "description": {
-      "en": "Rice grows well in waterlogged conditions and alluvial soil. Needs heavy irrigation.",
-      "hi": "चावल जलभराव की स्थिति और जलोढ़ मिट्टी में अच्छी तरह से बढ़ता है। इसे भारी सिंचाई की आवश्यकता होती है।"
+    id: 2,
+    name: { en: 'Wheat', hi: 'गेहूं' },
+    description: {
+      en: 'Wheat is one of the most important cereal crops, providing food for billions worldwide.',
+      hi: 'गेहूं सबसे महत्वपूर्ण अनाज फसलों में से एक है, जो दुनिया भर में अरबों लोगों को भोजन प्रदान करती है।'
     },
-    "seedSources": [
-      { "name": "Local Nursery C", "distanceKm": 3 },
-      { "name": "Local Nursery D", "distanceKm": 10 }
-    ]
+    idealTemperature: '15-25°C',
+    waterRequirement: { en: 'Medium', hi: 'मध्यम' },
+    yieldPerAcre: '25-35 quintals',
+    seasons: [{ en: 'Rabi', hi: 'रबी' }],
+    soilTypes: [
+      { en: 'Loamy', hi: 'दोमट मिट्टी' },
+      { en: 'Clay', hi: 'चिकनी मिट्टी' }
+    ],
+    isPopular: true,
+    marketPrice: { current: 2300, trend: 'up', change: 200 },
+    profitability: 78,
+    riskLevel: 'medium',
+    growthDuration: '120-130 days',
+    diseases: ['Rust', 'Smut', 'Bunt'],
+    nutrients: { N: 'High', P: 'Medium', K: 'Medium' },
+    aiScore: 88,
+    sustainabilityScore: 82
   },
   {
-    "id": 3,
-    "name": { "en": "Tomato", "hi": "टमाटर" },
-    "image": "/images/tomato.jpg",
-    "soilTypes": [{ "en": "Loamy", "hi": "दोमट मिट्टी" }, { "en": "Sandy", "hi": "रेतीली मिट्टी" }],
-    "seasons": [{ "en": "Summer", "hi": "गर्मी" }, { "en": "Winter", "hi": "सर्दी" }],
-    "idealTemperature": "18-30°C",
-    "waterRequirement": { "en": "Moderate", "hi": "मध्यम" },
-    "yieldPerAcre": "100-150 quintals",
-    "description": {
-      "en": "Tomatoes require well-drained soil and moderate watering. Can be grown in multiple seasons.",
-      "hi": "टमाटर को अच्छी जल निकासी वाली मिट्टी और मध्यम पानी की आवश्यकता होती है। इसे कई मौसमों में उगाया जा सकता है।"
+    id: 3,
+    name: { en: 'Sugarcane', hi: 'गन्ना' },
+    description: {
+      en: 'Sugarcane is a tropical crop that is the primary source of sugar production.',
+      hi: 'गन्ना एक उष्णकटिबंधीय फसल है जो चीनी उत्पादन का प्राथमिक स्रोत है।'
     },
-    "seedSources": [
-      { "name": "Nursery E", "distanceKm": 2 },
-      { "name": "Nursery F", "distanceKm": 6 }
-    ]
+    idealTemperature: '26-32°C',
+    waterRequirement: { en: 'High', hi: 'अधिक' },
+    yieldPerAcre: '350-450 quintals',
+    seasons: [{ en: 'Kharif', hi: 'खरीफ' }],
+    soilTypes: [
+      { en: 'Loamy', hi: 'दोमट मिट्टी' },
+      { en: 'Black', hi: 'काली मिट्टी' }
+    ],
+    isPopular: true,
+    marketPrice: { current: 3200, trend: 'stable', change: 0 },
+    profitability: 90,
+    riskLevel: 'low',
+    growthDuration: '12-18 months',
+    diseases: ['Red Rot', 'Smut', 'Wilt'],
+    nutrients: { N: 'High', P: 'High', K: 'High' },
+    aiScore: 95,
+    sustainabilityScore: 65
   },
   {
-    "id": 4,
-    "name": { "en": "Maize", "hi": "मक्का" },
-    "image": "/images/maize.jpg",
-    "soilTypes": [{ "en": "Loamy", "hi": "दोमट मिट्टी" }, { "en": "Alluvial", "hi": "जलोढ़ मिट्टी" }],
-    "seasons": [{ "en": "Kharif", "hi": "खरीफ" }, { "en": "Summer", "hi": "गर्मी" }],
-    "idealTemperature": "21-27°C",
-    "waterRequirement": { "en": "Moderate", "hi": "मध्यम" },
-    "yieldPerAcre": "20-25 quintals",
-    "description": {
-      "en": "Maize is a versatile crop grown in summer and monsoon seasons. It prefers well-drained loamy soil.",
-      "hi": "मक्का एक बहुमुखी फसल है जो गर्मी और मानसून के मौसम में उगाई जाती है। यह अच्छी जल निकासी वाली दोमट मिट्टी पसंद करती है।"
+    id: 4,
+    name: { en: 'Cotton', hi: 'कपास' },
+    description: {
+      en: 'Cotton is a major cash crop used in textile production worldwide.',
+      hi: 'कपास एक प्रमुख नकदी फसल है जिसका उपयोग दुनिया भर में कपड़ा उत्पादन में किया जाता है।'
     },
-    "seedSources": [
-      { "name": "Agro Seeds G", "distanceKm": 7 },
-      { "name": "Farm Supplies H", "distanceKm": 12 }
-    ]
+    idealTemperature: '21-32°C',
+    waterRequirement: { en: 'Medium', hi: 'मध्यम' },
+    yieldPerAcre: '15-20 quintals',
+    seasons: [{ en: 'Kharif', hi: 'खरीफ' }],
+    soilTypes: [
+      { en: 'Black', hi: 'काली मिट्टी' },
+      { en: 'Alluvial', hi: 'जलोढ़ मिट्टी' }
+    ],
+    isPopular: true,
+    marketPrice: { current: 6800, trend: 'up', change: 300 },
+    profitability: 72,
+    riskLevel: 'high',
+    growthDuration: '180-210 days',
+    diseases: ['Bollworm', 'Wilt', 'Leaf Curl'],
+    nutrients: { N: 'Medium', P: 'Medium', K: 'High' },
+    aiScore: 76,
+    sustainabilityScore: 58
   },
   {
-    "id": 5,
-    "name": { "en": "Sugarcane", "hi": "गन्ना" },
-    "image": "/images/sugarcane.jpg",
-    "soilTypes": [{ "en": "Loamy", "hi": "दोमट मिट्टी" }, { "en": "Clay Loam", "hi": "चिकनी दोमट मिट्टी" }],
-    "seasons": [{ "en": "Annual", "hi": "वार्षिक" }],
-    "idealTemperature": "20-30°C",
-    "waterRequirement": { "en": "High", "hi": "अधिक" },
-    "yieldPerAcre": "300-400 quintals",
-    "description": {
-      "en": "Sugarcane is a tall, perennial grass that is used to produce sugar. It requires a hot, humid climate and significant water.",
-      "hi": "गन्ना एक लंबी, बारहमासी घास है जिसका उपयोग चीनी के उत्पादन के लिए किया जाता है। इसे गर्म, आर्द्र जलवायु और महत्वपूर्ण पानी की आवश्यकता होती है।"
+    id: 5,
+    name: { en: 'Maize', hi: 'मक्का' },
+    description: {
+      en: 'Maize, also known as corn, is a versatile crop used for food, feed, and industrial products.',
+      hi: 'मक्का, जिसे भुट्टा भी कहा जाता है, एक बहुमुखी फसल है जिसका उपयोग भोजन, पशु चारा और औद्योगिक उत्पादों के लिए किया जाता है।'
     },
-    "seedSources": [
-      { "name": "Cane Masters I", "distanceKm": 15 },
-      { "name": "Sugar Corp J", "distanceKm": 20 }
-    ]
+    idealTemperature: '21-27°C',
+    waterRequirement: { en: 'Medium', hi: 'मध्यम' },
+    yieldPerAcre: '20-30 quintals',
+    seasons: [{ en: 'Kharif', hi: 'खरीफ' }],
+    soilTypes: [
+      { en: 'Alluvial', hi: 'जलोढ़ मिट्टी' },
+      { en: 'Red', hi: 'लाल मिट्टी' }
+    ],
+    isPopular: true,
+    marketPrice: { current: 1900, trend: 'stable', change: 50 },
+    profitability: 80,
+    riskLevel: 'medium',
+    growthDuration: '90-110 days',
+    diseases: ['Downy Mildew', 'Stalk Rot', 'Leaf Blight'],
+    nutrients: { N: 'High', P: 'Medium', K: 'Medium' },
+    aiScore: 85,
+    sustainabilityScore: 75
   },
   {
-    "id": 6,
-    "name": { "en": "Cotton", "hi": "कपास" },
-    "image": "/images/cotton.jpg",
-    "soilTypes": [{ "en": "Black", "hi": "काली मिट्टी" }, { "en": "Alluvial", "hi": "जलोढ़ मिट्टी" }],
-    "seasons": [{ "en": "Kharif", "hi": "खरीफ" }],
-    "idealTemperature": "21-30°C",
-    "waterRequirement": { "en": "Low to Moderate", "hi": "कम से मध्यम" },
-    "yieldPerAcre": "8-12 quintals",
-    "description": {
-      "en": "Cotton is a fiber crop that grows well in arid and semi-arid regions. It is well-suited for black soil.",
-      "hi": "कपास एक रेशे वाली फसल है जो शुष्क और अर्ध-शुष्क क्षेत्रों में अच्छी तरह से बढ़ती है। यह काली मिट्टी के लिए उपयुक्त है।"
+    id: 6,
+    name: { en: 'Mustard', hi: 'सरसों' },
+    description: {
+      en: 'Mustard is an oilseed crop widely cultivated for its edible oil and as a spice.',
+      hi: 'सरसों एक तिलहन फसल है जिसकी खेती इसके खाद्य तेल और मसाले के रूप में व्यापक रूप से की जाती है।'
     },
-    "seedSources": [
-      { "name": "Fiber Farms K", "distanceKm": 18 },
-      { "name": "Textile Seeds L", "distanceKm": 25 }
-    ]
+    idealTemperature: '10-25°C',
+    waterRequirement: { en: 'Low', hi: 'कम' },
+    yieldPerAcre: '8-12 quintals',
+    seasons: [{ en: 'Rabi', hi: 'रबी' }],
+    soilTypes: [
+      { en: 'Loamy', hi: 'दोमट मिट्टी' },
+      { en: 'Sandy Loam', hi: 'रेतीली दोमट' }
+    ],
+    isPopular: true,
+    marketPrice: { current: 5400, trend: 'down', change: -100 },
+    profitability: 75,
+    riskLevel: 'medium',
+    growthDuration: '110-140 days',
+    diseases: ['Alternaria Blight', 'White Rust', 'Downy Mildew'],
+    nutrients: { N: 'Medium', P: 'Medium', K: 'Low' },
+    aiScore: 82,
+    sustainabilityScore: 85
   },
   {
-    "id": 7,
-    "name": { "en": "Potato", "hi": "आलू" },
-    "image": "/images/potato.jpg",
-    "soilTypes": [{ "en": "Sandy Loam", "hi": "रेतीली दोमट मिट्टी" }, { "en": "Alluvial", "hi": "जलोढ़ मिट्टी" }],
-    "seasons": [{ "en": "Rabi", "hi": "रबी" }, { "en": "Winter", "hi": "सर्दी" }],
-    "idealTemperature": "14-21°C",
-    "waterRequirement": { "en": "Moderate", "hi": "मध्यम" },
-    "yieldPerAcre": "100-120 quintals",
-    "description": {
-      "en": "Potato is a root vegetable that thrives in cool weather. It requires well-drained, fertile soil.",
-      "hi": "आलू एक जड़ वाली सब्जी है जो ठंडे मौसम में अच्छी होती है। इसे अच्छी जल निकासी वाली, उपजाऊ मिट्टी की आवश्यकता होती है।"
+    id: 7,
+    name: { en: 'Soybean', hi: 'सोयाबीन' },
+    description: {
+      en: 'Soybean is a legume rich in protein and oil, used for food and animal feed.',
+      hi: 'सोयाबीन प्रोटीन और तेल से भरपूर एक फली है, जिसका उपयोग भोजन और पशु आहार के लिए किया जाता है।'
     },
-    "seedSources": [
-      { "name": "Tuber Traders M", "distanceKm": 4 },
-      { "name": "Green Valley Nursery", "distanceKm": 9 }
-    ]
+    idealTemperature: '25-30°C',
+    waterRequirement: { en: 'Medium', hi: 'मध्यम' },
+    yieldPerAcre: '10-15 quintals',
+    seasons: [{ en: 'Kharif', hi: 'खरीफ' }],
+    soilTypes: [
+      { en: 'Loamy', hi: 'दोमट मिट्टी' },
+      { en: 'Clay Loam', hi: 'चिकनी दोमट' }
+    ],
+    isPopular: true,
+    marketPrice: { current: 4200, trend: 'up', change: 250 },
+    profitability: 88,
+    riskLevel: 'medium',
+    growthDuration: '90-120 days',
+    diseases: ['Yellow Mosaic Virus', 'Rust', 'Bacterial Pustule'],
+    nutrients: { N: 'Low', P: 'High', K: 'Medium' },
+    aiScore: 90,
+    sustainabilityScore: 80
   },
   {
-    "id": 8,
-    "name": { "en": "Mustard", "hi": "सरसों" },
-    "image": "/images/mustard.jpg",
-    "soilTypes": [{ "en": "Light Loam", "hi": "हल्की दोमट मिट्टी" }, { "en": "Heavy Loam", "hi": "भारी दोमट मिट्टी" }],
-    "seasons": [{ "en": "Rabi", "hi": "रबी" }],
-    "idealTemperature": "10-25°C",
-    "waterRequirement": { "en": "Low", "hi": "कम" },
-    "yieldPerAcre": "8-10 quintals",
-    "description": {
-      "en": "Mustard is a major oilseed crop in India, grown in the Rabi season. It requires cool and dry weather.",
-      "hi": "सरसों भारत की एक प्रमुख तिलहन फसल है, जो रबी मौसम में उगाई जाती है। इसे ठंडे और शुष्क मौसम की आवश्यकता होती है।"
+    id: 8,
+    name: { en: 'Groundnut', hi: 'मूंगफली' },
+    description: {
+      en: 'Groundnut, or peanut, is a legume crop grown for its edible seeds and oil.',
+      hi: 'मूंगफली एक फलीदार फसल है जो इसके खाद्य बीजों और तेल के लिए उगाई जाती है।'
     },
-    "seedSources": [
-      { "name": "Oilseed Co.", "distanceKm": 11 },
-      { "name": "Rabi Seeds Inc.", "distanceKm": 14 }
-    ]
+    idealTemperature: '25-35°C',
+    waterRequirement: { en: 'Low', hi: 'कम' },
+    yieldPerAcre: '12-18 quintals',
+    seasons: [{ en: 'Kharif', hi: 'खरीफ' }, { en: 'Rabi', hi: 'रबी' }],
+    soilTypes: [
+      { en: 'Sandy', hi: 'रेतीली मिट्टी' },
+      { en: 'Loamy', hi: 'दोमट मिट्टी' }
+    ],
+    isPopular: true,
+    marketPrice: { current: 5800, trend: 'stable', change: 0 },
+    profitability: 70,
+    riskLevel: 'medium',
+    growthDuration: '100-130 days',
+    diseases: ['Tikka Disease', 'Rust', 'Collar Rot'],
+    nutrients: { N: 'Low', P: 'Medium', K: 'Medium' },
+    aiScore: 78,
+    sustainabilityScore: 72
   },
   {
-    "id": 9,
-    "name": { "en": "Soybean", "hi": "सोयाबीन" },
-    "image": "/images/soybean.jpg",
-    "soilTypes": [{ "en": "Well-drained Loam", "hi": "अच्छी जल निकासी वाली दोमट मिट्टी" }],
-    "seasons": [{ "en": "Kharif", "hi": "खरीफ" }],
-    "idealTemperature": "25-32°C",
-    "waterRequirement": { "en": "Moderate", "hi": "मध्यम" },
-    "yieldPerAcre": "10-12 quintals",
-    "description": {
-      "en": "Soybean is a legume rich in protein and oil. It thrives in warm and moist conditions during the Kharif season.",
-      "hi": "सोयाबीन प्रोटीन और तेल से भरपूर एक फली है। यह खरीफ मौसम के दौरान गर्म और नम परिस्थितियों में पनपती है।"
+    id: 9,
+    name: { en: 'Gram (Chickpea)', hi: 'चना' },
+    description: {
+      en: 'Gram, or chickpea, is a major pulse crop rich in protein.',
+      hi: 'चना प्रोटीन से भरपूर एक प्रमुख दलहनी फसल है।'
     },
-    "seedSources": [
-      { "name": "Protein Seeds Ltd.", "distanceKm": 22 },
-      { "name": "Healthy Harvest", "distanceKm": 30 }
-    ]
+    idealTemperature: '15-25°C',
+    waterRequirement: { en: 'Low', hi: 'कम' },
+    yieldPerAcre: '8-10 quintals',
+    seasons: [{ en: 'Rabi', hi: 'रबी' }],
+    soilTypes: [
+      { en: 'Light', hi: 'हल्की मिट्टी' },
+      { en: 'Loamy', hi: 'दोमट मिट्टी' }
+    ],
+    isPopular: true,
+    marketPrice: { current: 4800, trend: 'up', change: 100 },
+    profitability: 81,
+    riskLevel: 'low',
+    growthDuration: '90-110 days',
+    diseases: ['Wilt', 'Ascochyta Blight', 'Rust'],
+    nutrients: { N: 'Low', P: 'Medium', K: 'Low' },
+    aiScore: 84,
+    sustainabilityScore: 88
   },
   {
-    "id": 10,
-    "name": { "en": "Groundnut", "hi": "मूंगफली" },
-    "image": "/images/groundnut.jpg",
-    "soilTypes": [{ "en": "Sandy Loam", "hi": "रेतीली दोमट मिट्टी" }, { "en": "Loamy", "hi": "दोमट मिट्टी" }],
-    "seasons": [{ "en": "Kharif", "hi": "खरीफ" }, { "en": "Rabi", "hi": "रबी" }],
-    "idealTemperature": "25-35°C",
-    "waterRequirement": { "en": "Moderate", "hi": "मध्यम" },
-    "yieldPerAcre": "12-15 quintals",
-    "description": {
-      "en": "Also known as peanut, groundnut is a key oilseed crop. It requires a long and warm growing season.",
-      "hi": "मूंगफली, जिसे पीनट भी कहा जाता है, एक प्रमुख तिलहन फसल है। इसे लंबे और गर्म बढ़ते मौसम की आवश्यकता होती है।"
+    id: 10,
+    name: { en: 'Potato', hi: 'आलू' },
+    description: {
+      en: 'Potato is a starchy tuber vegetable and one of the world\'s most important food crops.',
+      hi: 'आलू एक स्टार्चयुक्त कंद वाली सब्जी है और दुनिया की सबसे महत्वपूर्ण खाद्य फसलों में से एक है।'
     },
-    "seedSources": [
-      { "name": "Nutty Farms", "distanceKm": 13 },
-      { "name": "Golden Pods", "distanceKm": 19 }
-    ]
+    idealTemperature: '15-20°C',
+    waterRequirement: { en: 'Medium', hi: 'मध्यम' },
+    yieldPerAcre: '100-150 quintals',
+    seasons: [{ en: 'Rabi', hi: 'रबी' }],
+    soilTypes: [
+      { en: 'Loamy', hi: 'दोमट मिट्टी' },
+      { en: 'Sandy Loam', hi: 'रेतीली दोमट' }
+    ],
+    isPopular: true,
+    marketPrice: { current: 1500, trend: 'down', change: -200 },
+    profitability: 85,
+    riskLevel: 'high',
+    growthDuration: '90-120 days',
+    diseases: ['Late Blight', 'Early Blight', 'Potato Scab'],
+    nutrients: { N: 'High', P: 'High', K: 'High' },
+    aiScore: 89,
+    sustainabilityScore: 68
   },
   {
-    "id": 11,
-    "name": { "en": "Chickpea", "hi": "चना" },
-    "image": "/images/chickpea.jpg",
-    "soilTypes": [{ "en": "Light to Heavy Soil", "hi": "हल्की से भारी मिट्टी" }],
-    "seasons": [{ "en": "Rabi", "hi": "रबी" }],
-    "idealTemperature": "15-25°C",
-    "waterRequirement": { "en": "Low", "hi": "कम" },
-    "yieldPerAcre": "8-10 quintals",
-    "description": {
-      "en": "Chickpea, or gram, is a major pulse crop grown in the Rabi season. It is highly drought-tolerant.",
-      "hi": "चना, या ग्राम, रबी मौसम में उगाई जाने वाली एक प्रमुख दलहन फसल है। यह अत्यधिक सूखा-सहिष्णु है।"
+    id: 11,
+    name: { en: 'Onion', hi: 'प्याज' },
+    description: {
+      en: 'Onion is a widely cultivated vegetable, known for its pungent flavor.',
+      hi: 'प्याज एक व्यापक रूप से खेती की जाने वाली सब्जी है, जो अपने तीखे स्वाद के लिए जानी जाती है।'
     },
-    "seedSources": [
-      { "name": "Pulse Point", "distanceKm": 9 },
-      { "name": "Gram Growers", "distanceKm": 16 }
-    ]
+    idealTemperature: '13-24°C',
+    waterRequirement: { en: 'Medium', hi: 'मध्यम' },
+    yieldPerAcre: '80-120 quintals',
+    seasons: [{ en: 'Rabi', hi: 'रबी' }, { en: 'Kharif', hi: 'खरीफ' }],
+    soilTypes: [
+      { en: 'Loamy', hi: 'दोमट मिट्टी' },
+      { en: 'Alluvial', hi: 'जलोढ़ मिट्टी' }
+    ],
+    isPopular: true,
+    marketPrice: { current: 2500, trend: 'up', change: 400 },
+    profitability: 76,
+    riskLevel: 'high',
+    growthDuration: '120-150 days',
+    diseases: ['Purple Blotch', 'Downy Mildew', 'Basal Rot'],
+    nutrients: { N: 'Medium', P: 'High', K: 'High' },
+    aiScore: 80,
+    sustainabilityScore: 70
   },
   {
-    "id": 12,
-    "name": { "en": "Onion", "hi": "प्याज" },
-    "image": "/images/onion.jpg",
-    "soilTypes": [{ "en": "Loamy", "hi": "दोमट मिट्टी" }, { "en": "Sandy Loam", "hi": "रेतीली दोमट मिट्टी" }],
-    "seasons": [{ "en": "Rabi", "hi": "रबी" }, { "en": "Kharif", "hi": "खरीफ" }],
-    "idealTemperature": "13-24°C",
-    "waterRequirement": { "en": "Moderate", "hi": "मध्यम" },
-    "yieldPerAcre": "100-120 quintals",
-    "description": {
-      "en": "Onion is a widely cultivated vegetable. It requires well-drained soil and a cool season for good bulb formation.",
-      "hi": "प्याज एक व्यापक रूप से खेती की जाने वाली सब्जी है। इसे अच्छी जल निकासी वाली मिट्टी और अच्छे कंद निर्माण के लिए ठंडे मौसम की आवश्यकता होती है।"
+    id: 12,
+    name: { en: 'Tomato', hi: 'टमाटर' },
+    description: {
+      en: 'Tomato is a popular fruit, typically eaten as a vegetable, and used in cuisines worldwide.',
+      hi: 'टमाटर एक लोकप्रिय फल है, जिसे आमतौर पर सब्जी के रूप में खाया जाता है, और दुनिया भर के व्यंजनों में उपयोग किया जाता है।'
     },
-    "seedSources": [
-      { "name": "Bulb Basics", "distanceKm": 5 },
-      { "name": "Veggie Seeds", "distanceKm": 8 }
-    ]
+    idealTemperature: '21-29°C',
+    waterRequirement: { en: 'High', hi: 'अधिक' },
+    yieldPerAcre: '150-200 quintals',
+    seasons: [{ en: 'Rabi', hi: 'रबी' }, { en: 'Kharif', hi: 'खरीफ' }],
+    soilTypes: [
+      { en: 'Sandy Loam', hi: 'रेतीली दोमट' },
+      { en: 'Red', hi: 'लाल मिट्टी' }
+    ],
+    isPopular: true,
+    marketPrice: { current: 3000, trend: 'up', change: 500 },
+    profitability: 79,
+    riskLevel: 'high',
+    growthDuration: '90-140 days',
+    diseases: ['Early Blight', 'Late Blight', 'Leaf Curl Virus'],
+    nutrients: { N: 'Medium', P: 'High', K: 'High' },
+    aiScore: 83,
+    sustainabilityScore: 67
   },
   {
-    "id": 13,
-    "name": { "en": "Garlic", "hi": "लहसुन" },
-    "image": "/images/garlic.jpg",
-    "soilTypes": [{ "en": "Sandy Loam", "hi": "रेतीली दोमट मिट्टी" }, { "en": "Silt Loam", "hi": "गाद दोमट मिट्टी" }],
-    "seasons": [{ "en": "Rabi", "hi": "रबी" }],
-    "idealTemperature": "12-18°C",
-    "waterRequirement": { "en": "Moderate", "hi": "मध्यम" },
-    "yieldPerAcre": "40-50 quintals",
-    "description": {
-      "en": "Garlic is grown for its bulbs and is a popular spice. It prefers a cool and moist period during growth and a dry period during maturity.",
-      "hi": "लहसुन अपने कंदों के लिए उगाया जाता है और एक लोकप्रिय मसाला है। यह वृद्धि के दौरान ठंडी और नम अवधि और परिपक्वता के दौरान सूखी अवधि पसंद करता है।"
+    id: 13,
+    name: { en: 'Bajra (Pearl Millet)', hi: 'बाजरा' },
+    description: {
+      en: 'Bajra is a drought-tolerant millet crop, a staple food in arid and semi-arid regions.',
+      hi: 'बाजरा एक सूखा-सहिष्णु बाजरा फसल है, जो शुष्क और अर्ध-शुष्क क्षेत्रों में एक मुख्य भोजन है।'
     },
-    "seedSources": [
-      { "name": "Spice Seeds Co.", "distanceKm": 10 },
-      { "name": "Aroma Farms", "distanceKm": 12 }
-    ]
+    idealTemperature: '25-35°C',
+    waterRequirement: { en: 'Low', hi: 'कम' },
+    yieldPerAcre: '10-12 quintals',
+    seasons: [{ en: 'Kharif', hi: 'खरीफ' }],
+    soilTypes: [
+      { en: 'Sandy', hi: 'रेतीली मिट्टी' },
+      { en: 'Light', hi: 'हल्की मिट्टी' }
+    ],
+    isPopular: false,
+    marketPrice: { current: 2050, trend: 'stable', change: 20 },
+    profitability: 65,
+    riskLevel: 'low',
+    growthDuration: '75-90 days',
+    diseases: ['Downy Mildew', 'Ergot', 'Smut'],
+    nutrients: { N: 'Low', P: 'Low', K: 'Low' },
+    aiScore: 75,
+    sustainabilityScore: 92
   },
   {
-    "id": 14,
-    "name": { "en": "Ginger", "hi": "अदरक" },
-    "image": "/images/ginger.jpg",
-    "soilTypes": [{ "en": "Loamy", "hi": "दोमट मिट्टी" }, { "en": "Sandy Loam", "hi": "रेतीली दोमट मिट्टी" }],
-    "seasons": [{ "en": "Kharif", "hi": "खरीफ" }],
-    "idealTemperature": "20-30°C",
-    "waterRequirement": { "en": "High", "hi": "अधिक" },
-    "yieldPerAcre": "60-70 quintals",
-    "description": {
-      "en": "Ginger is a tropical plant grown for its aromatic rhizomes. It thrives in warm, humid conditions with good rainfall.",
-      "hi": "अदरक एक उष्णकटिबंधीय पौधा है जो अपने सुगंधित प्रकंदों के लिए उगाया जाता है। यह अच्छी वर्षा के साथ गर्म, आर्द्र परिस्थितियों में पनपता है।"
+    id: 14,
+    name: { en: 'Jowar (Sorghum)', hi: 'ज्वार' },
+    description: {
+      en: 'Jowar is a major food and fodder crop, known for its high drought resistance.',
+      hi: 'ज्वार एक प्रमुख खाद्य और चारा फसल है, जो अपनी उच्च सूखा प्रतिरोध के लिए जानी जाती है।'
     },
-    "seedSources": [
-      { "name": "Rhizome Retail", "distanceKm": 17 },
-      { "name": "Tropical Spices", "distanceKm": 24 }
-    ]
+    idealTemperature: '26-30°C',
+    waterRequirement: { en: 'Low', hi: 'कम' },
+    yieldPerAcre: '15-20 quintals (grain)',
+    seasons: [{ en: 'Kharif', hi: 'खरीफ' }],
+    soilTypes: [
+      { en: 'Black', hi: 'काली मिट्टी' },
+      { en: 'Loamy', hi: 'दोमट मिट्टी' }
+    ],
+    isPopular: false,
+    marketPrice: { current: 2800, trend: 'stable', change: 0 },
+    profitability: 68,
+    riskLevel: 'low',
+    growthDuration: '100-120 days',
+    diseases: ['Grain Smut', 'Downy Mildew', 'Anthracnose'],
+    nutrients: { N: 'Medium', P: 'Low', K: 'Low' },
+    aiScore: 77,
+    sustainabilityScore: 90
   },
   {
-    "id": 15,
-    "name": { "en": "Turmeric", "hi": "हल्दी" },
-    "image": "/images/turmeric.jpg",
-    "soilTypes": [{ "en": "Loamy", "hi": "दोमट मिट्टी" }, { "en": "Clay Loam", "hi": "चिकनी दोमट मिट्टी" }],
-    "seasons": [{ "en": "Kharif", "hi": "खरीफ" }],
-    "idealTemperature": "20-35°C",
-    "waterRequirement": { "en": "High", "hi": "अधिक" },
-    "yieldPerAcre": "80-100 quintals",
-    "description": {
-      "en": "Turmeric is a flowering plant of the ginger family, grown for its rhizomes which are used as a spice. Needs heavy manuring.",
-      "hi": "हल्दी अदरक परिवार का एक फूल वाला पौधा है, जिसे इसके प्रकंदों के लिए उगाया जाता है जिनका उपयोग मसाले के रूप में किया जाता है। इसे भारी खाद की आवश्यकता होती है।"
+    id: 15,
+    name: { en: 'Barley', hi: 'जौ' },
+    description: {
+      en: 'Barley is a cereal grain used for animal fodder, malting, and as a health food.',
+      hi: 'जौ एक अनाज है जिसका उपयोग पशुओं के चारे, माल्टिंग और स्वास्थ्य भोजन के रूप में किया जाता है।'
     },
-    "seedSources": [
-      { "name": "Golden Spice Co.", "distanceKm": 19 },
-      { "name": "Curcumin Cultivators", "distanceKm": 28 }
-    ]
+    idealTemperature: '12-20°C',
+    waterRequirement: { en: 'Low', hi: 'कम' },
+    yieldPerAcre: '15-20 quintals',
+    seasons: [{ en: 'Rabi', hi: 'रबी' }],
+    soilTypes: [
+      { en: 'Loamy', hi: 'दोमट मिट्टी' },
+      { en: 'Light Clay', hi: 'हल्की चिकनी मिट्टी' }
+    ],
+    isPopular: false,
+    marketPrice: { current: 1800, trend: 'down', change: -50 },
+    profitability: 60,
+    riskLevel: 'low',
+    growthDuration: '110-120 days',
+    diseases: ['Loose Smut', 'Covered Smut', 'Rust'],
+    nutrients: { N: 'Medium', P: 'Medium', K: 'Low' },
+    aiScore: 72,
+    sustainabilityScore: 84
   },
   {
-    "id": 16,
-    "name": { "en": "Chilli", "hi": "मिर्च" },
-    "image": "/images/chilli.jpg",
-    "soilTypes": [{ "en": "Loamy", "hi": "दोमट मिट्टी" }, { "en": "Black", "hi": "काली मिट्टी" }],
-    "seasons": [{ "en": "Kharif", "hi": "खरीफ" }, { "en": "Rabi", "hi": "रबी" }],
-    "idealTemperature": "20-25°C",
-    "waterRequirement": { "en": "Moderate", "hi": "मध्यम" },
-    "yieldPerAcre": "30-40 quintals (green)",
-    "description": {
-      "en": "Chilli is the fruit of plants from the genus Capsicum. It is cultivated for its pungency and color.",
-      "hi": "मिर्च कैप्सिकम जीनस के पौधों का फल है। इसकी खेती इसके तीखेपन और रंग के लिए की जाती है।"
+    id: 16,
+    name: { en: 'Sunflower', hi: 'सूरजमुखी' },
+    description: {
+      en: 'Sunflower is an oilseed crop cultivated for its high-quality edible oil.',
+      hi: 'सूरजमुखी एक तिलहन फसल है जिसकी खेती इसके उच्च गुणवत्ता वाले खाद्य तेल के लिए की जाती है।'
     },
-    "seedSources": [
-      { "name": "Spicy Seeds", "distanceKm": 7 },
-      { "name": "Hot Peppers Inc.", "distanceKm": 11 }
-    ]
+    idealTemperature: '20-25°C',
+    waterRequirement: { en: 'Medium', hi: 'मध्यम' },
+    yieldPerAcre: '8-10 quintals',
+    seasons: [{ en: 'Rabi', hi: 'रबी' }, { en: 'Kharif', hi: 'खरीफ' }],
+    soilTypes: [
+      { en: 'Black', hi: 'काली मिट्टी' },
+      { en: 'Alluvial', hi: 'जलोढ़ मिट्टी' }
+    ],
+    isPopular: false,
+    marketPrice: { current: 5200, trend: 'up', change: 150 },
+    profitability: 73,
+    riskLevel: 'medium',
+    growthDuration: '90-100 days',
+    diseases: ['Downy Mildew', 'Rust', 'Sclerotinia Wilt'],
+    nutrients: { N: 'Medium', P: 'High', K: 'Medium' },
+    aiScore: 79,
+    sustainabilityScore: 76
   },
   {
-    "id": 17,
-    "name": { "en": "Mango", "hi": "आम" },
-    "image": "/images/mango.jpg",
-    "soilTypes": [{ "en": "Alluvial", "hi": "जलोढ़ मिट्टी" }, { "en": "Loamy", "hi": "दोमट मिट्टी" }],
-    "seasons": [{ "en": "Perennial", "hi": "बारहमासी" }],
-    "idealTemperature": "24-27°C",
-    "waterRequirement": { "en": "Moderate", "hi": "मध्यम" },
-    "yieldPerAcre": "30-50 quintals",
-    "description": {
-      "en": "Mango, the 'king of fruits', is a tropical stone fruit. India is the largest producer of mangoes in the world.",
-      "hi": "आम, 'फलों का राजा', एक उष्णकटिबंधीय गुठली वाला फल है। भारत दुनिया में आम का सबसे बड़ा उत्पादक है।"
+    id: 17,
+    name: { en: 'Jute', hi: 'जूट' },
+    description: {
+      en: 'Jute is a natural fiber crop, known as the "Golden Fibre," used for making sacks and ropes.',
+      hi: 'जूट एक प्राकृतिक फाइबर फसल है, जिसे "गोल्डन फाइबर" के रूप में जाना जाता है, जिसका उपयोग बोरे और रस्सियाँ बनाने के लिए किया जाता है।'
     },
-    "seedSources": [
-      { "name": "Royal Orchards", "distanceKm": 35 },
-      { "name": "Fruit King Nursery", "distanceKm": 40 }
-    ]
+    idealTemperature: '24-35°C',
+    waterRequirement: { en: 'High', hi: 'अधिक' },
+    yieldPerAcre: '10-15 quintals (fibre)',
+    seasons: [{ en: 'Kharif', hi: 'खरीफ' }],
+    soilTypes: [
+      { en: 'Alluvial', hi: 'जलोढ़ मिट्टी' },
+      { en: 'Loamy', hi: 'दोमट मिट्टी' }
+    ],
+    isPopular: false,
+    marketPrice: { current: 5500, trend: 'stable', change: 0 },
+    profitability: 65,
+    riskLevel: 'medium',
+    growthDuration: '120-150 days',
+    diseases: ['Stem Rot', 'Anthracnose', 'Root Rot'],
+    nutrients: { N: 'High', P: 'Low', K: 'Medium' },
+    aiScore: 70,
+    sustainabilityScore: 85
   },
   {
-    "id": 18,
-    "name": { "en": "Banana", "hi": "केला" },
-    "image": "/images/banana.jpg",
-    "soilTypes": [{ "en": "Rich Loamy", "hi": "समृद्ध दोमट मिट्टी" }, { "en": "Volcanic", "hi": "ज्वालामुखीय मिट्टी" }],
-    "seasons": [{ "en": "Perennial", "hi": "बारहमासी" }],
-    "idealTemperature": "15-35°C",
-    "waterRequirement": { "en": "High", "hi": "अधिक" },
-    "yieldPerAcre": "200-400 quintals",
-    "description": {
-      "en": "Banana is an elongated, edible fruit produced by several kinds of large herbaceous flowering plants. It requires high humidity and water.",
-      "hi": "केला एक लंबा, खाद्य फल है जो कई प्रकार के बड़े शाकीय पुष्पीय पौधों द्वारा उत्पादित होता है। इसे उच्च आर्द्रता और पानी की आवश्यकता होती है।"
+    id: 18,
+    name: { en: 'Tea', hi: 'चाय' },
+    description: {
+      en: 'Tea is an aromatic beverage prepared from the leaves of Camellia sinensis, a major plantation crop.',
+      hi: 'चाय कैमेलिया साइनेंसिस की पत्तियों से तैयार किया जाने वाला एक सुगंधित पेय है, जो एक प्रमुख वृक्षारोपण फसल है।'
     },
-    "seedSources": [
-      { "name": "Tropical Fruit Co.", "distanceKm": 25 },
-      { "name": "Banana Bunch Nursery", "distanceKm": 32 }
-    ]
+    idealTemperature: '20-30°C',
+    waterRequirement: { en: 'High', hi: 'अधिक' },
+    yieldPerAcre: '8-12 quintals (made tea)',
+    seasons: [{ en: 'Perennial', hi: 'बारहमासी' }],
+    soilTypes: [
+      { en: 'Loamy', hi: 'दोमट मिट्टी' },
+      { en: 'Forest Soil', hi: 'वन मिट्टी' }
+    ],
+    isPopular: true,
+    marketPrice: { current: 15000, trend: 'up', change: 500 },
+    profitability: 88,
+    riskLevel: 'medium',
+    growthDuration: '3-5 years to mature',
+    diseases: ['Blister Blight', 'Red Rust', 'Black Rot'],
+    nutrients: { N: 'High', P: 'Medium', K: 'High' },
+    aiScore: 91,
+    sustainabilityScore: 60
   },
   {
-    "id": 19,
-    "name": { "en": "Jute", "hi": "जूट" },
-    "image": "/images/jute.jpg",
-    "soilTypes": [{ "en": "Alluvial", "hi": "जलोढ़ मिट्टी" }],
-    "seasons": [{ "en": "Kharif", "hi": "खरीफ" }],
-    "idealTemperature": "24-37°C",
-    "waterRequirement": { "en": "High", "hi": "अधिक" },
-    "yieldPerAcre": "10-12 quintals (fiber)",
-    "description": {
-      "en": "Jute is a long, soft, shiny bast fiber that can be spun into coarse, strong threads. It is known as the 'Golden Fibre'.",
-      "hi": "जूट एक लंबा, नरम, चमकदार बास्ट फाइबर है जिसे मोटे, मजबूत धागों में काता जा सकता है। इसे 'गोल्डन फाइबर' के रूप में जाना जाता है।"
+    id: 19,
+    name: { en: 'Coffee', hi: 'कॉफ़ी' },
+    description: {
+      en: 'Coffee is a brewed drink from roasted coffee beans, a major global commodity.',
+      hi: 'कॉफी भुनी हुई कॉफी बीन्स से बना एक पेय है, जो एक प्रमुख वैश्विक वस्तु है।'
     },
-    "seedSources": [
-      { "name": "Golden Fibre Seeds", "distanceKm": 50 },
-      { "name": "East India Fibres", "distanceKm": 65 }
-    ]
+    idealTemperature: '15-28°C',
+    waterRequirement: { en: 'High', hi: 'अधिक' },
+    yieldPerAcre: '4-6 quintals (clean coffee)',
+    seasons: [{ en: 'Perennial', hi: 'बारहमासी' }],
+    soilTypes: [
+      { en: 'Laterite', hi: 'लैटेराइट मिट्टी' },
+      { en: 'Loamy', hi: 'दोमट मिट्टी' }
+    ],
+    isPopular: true,
+    marketPrice: { current: 20000, trend: 'stable', change: -100 },
+    profitability: 86,
+    riskLevel: 'high',
+    growthDuration: '4-5 years to mature',
+    diseases: ['Coffee Leaf Rust', 'Berry Borer', 'White Stem Borer'],
+    nutrients: { N: 'High', P: 'Medium', K: 'High' },
+    aiScore: 87,
+    sustainabilityScore: 55
   },
   {
-    "id": 20,
-    "name": { "en": "Lentil", "hi": "मसूर" },
-    "image": "/images/lentil.jpg",
-    "soilTypes": [{ "en": "Alluvial", "hi": "जलोढ़ मिट्टी" }, { "en": "Loamy", "hi": "दोमट मिट्टी" }],
-    "seasons": [{ "en": "Rabi", "hi": "रबी" }],
-    "idealTemperature": "18-30°C",
-    "waterRequirement": { "en": "Low", "hi": "कम" },
-    "yieldPerAcre": "8-10 quintals",
-    "description": {
-      "en": "Lentil (Masoor) is an edible legume. It is a bushy annual plant known for its lens-shaped seeds and is a major pulse crop.",
-      "hi": "मसूर एक खाद्य फली है। यह अपने लेंस के आकार के बीजों के लिए जाना जाने वाला एक झाड़ीदार वार्षिक पौधा है और एक प्रमुख दलहन फसल है।"
+    id: 20,
+    name: { en: 'Turmeric', hi: 'हल्दी' },
+    description: {
+      en: 'Turmeric is a flowering plant, the rhizomes of which are used in cooking and traditional medicine.',
+      hi: 'हल्दी एक फूल वाला पौधा है, जिसके प्रकंदों का उपयोग खाना पकाने और पारंपरिक चिकित्सा में किया जाता है।'
     },
-    "seedSources": [
-      { "name": "Pulse Pro", "distanceKm": 14 },
-      { "name": "Legume Leaders", "distanceKm": 21 }
-    ]
+    idealTemperature: '20-30°C',
+    waterRequirement: { en: 'Medium', hi: 'मध्यम' },
+    yieldPerAcre: '80-100 quintals (fresh rhizomes)',
+    seasons: [{ en: 'Kharif', hi: 'खरीफ' }],
+    soilTypes: [
+      { en: 'Loamy', hi: 'दोमट मिट्टी' },
+      { en: 'Sandy Loam', hi: 'रेतीली दोमट' }
+    ],
+    isPopular: true,
+    marketPrice: { current: 8000, trend: 'up', change: 600 },
+    profitability: 82,
+    riskLevel: 'low',
+    growthDuration: '7-9 months',
+    diseases: ['Leaf Blotch', 'Rhizome Rot', 'Leaf Spot'],
+    nutrients: { N: 'Medium', P: 'Medium', K: 'High' },
+    aiScore: 86,
+    sustainabilityScore: 78
+  },
+  {
+    id: 21,
+    name: { en: 'Lentil (Masur)', hi: 'मसूर' },
+    description: {
+      en: 'Lentil is a pulse crop known for its lens-shaped seeds and is a staple in many diets.',
+      hi: 'मसूर एक दलहनी फसल है जो अपने लेंस के आकार के बीजों के लिए जानी जाती है और कई आहारों में मुख्य है।'
+    },
+    idealTemperature: '18-30°C',
+    waterRequirement: { en: 'Low', hi: 'कम' },
+    yieldPerAcre: '6-8 quintals',
+    seasons: [{ en: 'Rabi', hi: 'रबी' }],
+    soilTypes: [
+      { en: 'Alluvial', hi: 'जलोढ़ मिट्टी' },
+      { en: 'Light', hi: 'हल्की मिट्टी' }
+    ],
+    isPopular: true,
+    marketPrice: { current: 6200, trend: 'stable', change: 50 },
+    profitability: 77,
+    riskLevel: 'low',
+    growthDuration: '100-120 days',
+    diseases: ['Wilt', 'Rust', 'Ascochyta Blight'],
+    nutrients: { N: 'Low', P: 'Medium', K: 'Low' },
+    aiScore: 81,
+    sustainabilityScore: 89
+  },
+  {
+    id: 22,
+    name: { en: 'Mango', hi: 'आम' },
+    description: {
+      en: 'Mango, the "King of Fruits," is a tropical stone fruit cherished for its sweet taste.',
+      hi: 'आम, "फलों का राजा", एक उष्णकटिबंधीय फल है जो अपने मीठे स्वाद के लिए पसंद किया जाता है।'
+    },
+    idealTemperature: '24-30°C',
+    waterRequirement: { en: 'Medium', hi: 'मध्यम' },
+    yieldPerAcre: '30-40 quintals',
+    seasons: [{ en: 'Perennial', hi: 'बारहमासी' }],
+    soilTypes: [
+      { en: 'Alluvial', hi: 'जलोढ़ मिट्टी' },
+      { en: 'Laterite', hi: 'लैटेराइट मिट्टी' }
+    ],
+    isPopular: true,
+    marketPrice: { current: 7000, trend: 'up', change: 1000 },
+    profitability: 92,
+    riskLevel: 'high',
+    growthDuration: '5-8 years to fruit',
+    diseases: ['Anthracnose', 'Powdery Mildew', 'Mango Malformation'],
+    nutrients: { N: 'Medium', P: 'Low', K: 'Medium' },
+    aiScore: 94,
+    sustainabilityScore: 62
+  },
+  {
+    id: 23,
+    name: { en: 'Banana', hi: 'केला' },
+    description: {
+      en: 'Banana is an elongated, edible fruit, botanically a berry, produced by several kinds of large herbaceous flowering plants.',
+      hi: 'केला एक लंबा, खाद्य फल है, जो वानस्पतिक रूप से एक बेरी है, जिसे कई प्रकार के बड़े शाकीय पुष्पीय पौधों द्वारा उत्पादित किया जाता है।'
+    },
+    idealTemperature: '25-30°C',
+    waterRequirement: { en: 'High', hi: 'अधिक' },
+    yieldPerAcre: '200-250 quintals',
+    seasons: [{ en: 'Perennial', hi: 'बारहमासी' }],
+    soilTypes: [
+      { en: 'Loamy', hi: 'दोमट मिट्टी' },
+      { en: 'Volcanic', hi: 'ज्वालामुखीय मिट्टी' }
+    ],
+    isPopular: true,
+    marketPrice: { current: 1800, trend: 'stable', change: -50 },
+    profitability: 89,
+    riskLevel: 'medium',
+    growthDuration: '9-12 months',
+    diseases: ['Panama Wilt', 'Sigatoka Leaf Spot', 'Bunchy Top Virus'],
+    nutrients: { N: 'High', P: 'Medium', K: 'High' },
+    aiScore: 93,
+    sustainabilityScore: 71
+  },
+  {
+    id: 24,
+    name: { en: 'Safflower', hi: 'कुसुम' },
+    description: {
+      en: 'Safflower is a thistle-like annual plant grown for its vegetable oil and as a birdseed.',
+      hi: 'कुसुम एक थीस्ल जैसा वार्षिक पौधा है जिसे इसके वनस्पति तेल और पक्षियों के चारे के रूप में उगाया जाता है।'
+    },
+    idealTemperature: '15-25°C',
+    waterRequirement: { en: 'Low', hi: 'कम' },
+    yieldPerAcre: '6-9 quintals',
+    seasons: [{ en: 'Rabi', hi: 'रबी' }],
+    soilTypes: [
+      { en: 'Black', hi: 'काली मिट्टी' },
+      { en: 'Medium', hi: 'मध्यम मिट्टी' }
+    ],
+    isPopular: false,
+    marketPrice: { current: 5300, trend: 'down', change: -150 },
+    profitability: 62,
+    riskLevel: 'low',
+    growthDuration: '120-160 days',
+    diseases: ['Alternaria Leaf Spot', 'Rust', 'Wilt'],
+    nutrients: { N: 'Low', P: 'Medium', K: 'Low' },
+    aiScore: 68,
+    sustainabilityScore: 86
   }
-]
+];
